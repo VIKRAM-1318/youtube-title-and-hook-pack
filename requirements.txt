@@ -1,0 +1,2 @@
+# Nothing needed. The skill is paste-in text; the optional demo scripts use
+# Python 3.9+ standard library only. No third-party dependencies.
